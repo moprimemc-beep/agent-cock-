@@ -1,0 +1,3 @@
+# Ausschlussliste / Opt-out
+# Eine Firma (Name) oder Domain pro Zeile, die niemals recherchiert/kontaktiert werden soll.
+# Wird automatisch von "leadgen opt-out" ergaenzt und bei jedem Lauf respektiert.

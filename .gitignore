@@ -1,0 +1,16 @@
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Daten & Logs (werden zur Laufzeit erzeugt)
+data/*.db
+data/*.db-journal
+data/dashboard.html
+data/drafts/*
+!data/drafts/.gitkeep
+logs/*.log

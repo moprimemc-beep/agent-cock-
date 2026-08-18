@@ -1,0 +1,67 @@
+# Konfiguration fuer den Handwerk-Lead-Generation-Agenten
+# Passe Regionen, Gewerke und Tageslimits hier an, ohne Code zu aendern.
+
+research:
+  # Bundeslaender / Staedte, die durchsucht werden sollen
+  regions:
+    - bundesland: "Bayern"
+      cities: ["München", "Nürnberg", "Augsburg"]
+    - bundesland: "Nordrhein-Westfalen"
+      cities: ["Köln", "Dortmund", "Essen"]
+    - bundesland: "Baden-Württemberg"
+      cities: ["Stuttgart", "Mannheim", "Karlsruhe"]
+
+  # Gesuchte Gewerke (OpenStreetMap craft=*/office=* Tags)
+  trades:
+    - key: "dachdecker"
+      label: "Dachdecker"
+      osm_tags: ["craft=roofer"]
+    - key: "elektriker"
+      label: "Elektriker"
+      osm_tags: ["craft=electrician"]
+    - key: "sanitaer_heizung_klima"
+      label: "Sanitär/Heizung/Klima"
+      osm_tags: ["craft=plumber", "craft=hvac"]
+    - key: "maler"
+      label: "Maler"
+      osm_tags: ["craft=painter"]
+    - key: "schreiner_tischler"
+      label: "Schreiner/Tischler"
+      osm_tags: ["craft=carpenter", "craft=joiner"]
+    - key: "metallbauer"
+      label: "Metallbauer"
+      osm_tags: ["craft=metal_construction"]
+    - key: "garten_landschaftsbau"
+      label: "Garten- und Landschaftsbau"
+      osm_tags: ["craft=gardener"]
+    - key: "bauunternehmen"
+      label: "Bauunternehmen"
+      osm_tags: ["craft=builder", "office=construction_company"]
+
+  # Maximale Anzahl NEUER Unternehmen pro Lauf (Tagesumfang, einstellbar)
+  daily_limit: 25
+
+  overpass_url: "https://overpass-api.de/api/interpreter"
+  request_timeout_seconds: 30
+
+analysis:
+  request_timeout_seconds: 10
+  user_agent: "HandwerkLeadgenBot/1.0 (+kontakt: siehe Impressum des Betreibers)"
+
+scoring:
+  thresholds:
+    sehr_gut: 90
+    gut: 75
+    mittel: 50
+
+email:
+  sender_name: "Ihr Name"
+  company_name: "Ihre Agentur"
+
+compliance:
+  # Firmen/Domains, die niemals kontaktiert werden duerfen (eine pro Zeile)
+  exclusion_list_path: "config/exclusion_list.txt"
+
+schedule:
+  # Uhrzeit fuer den taeglichen Automatiklauf (24h, lokale Zeit des Servers)
+  daily_time: "08:00"

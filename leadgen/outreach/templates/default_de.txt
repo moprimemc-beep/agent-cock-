@@ -1,0 +1,14 @@
+Hallo,
+
+mein Name ist {absender_name} von {absender_firma}. Wir unterstuetzen Handwerksbetriebe wie {firma} in {stadt} dabei, online besser gefunden zu werden.
+
+Bei unserer Recherche zu Betrieben im Bereich {branche} in {stadt} {situation}.
+
+Falls Sie offen fuer ein kurzes, unverbindliches Gespraech dazu sind, melde ich mich gerne telefonisch oder wir vereinbaren einen kurzen Termin - ganz ohne Verpflichtung.
+
+Viele Gruesse
+{absender_name}
+{absender_firma}
+
+---
+[ENTWURF - noch nicht versendet. Bitte vor dem Versand pruefen und persoenlich freigeben.]
